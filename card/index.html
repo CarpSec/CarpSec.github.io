@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Carp — 活名片</title>
+<meta name="description" content="Carp 的活名片：大学生IT创新工作室负责人、Github开源作者、渗透测试工程师。点一下翻面，全部链接都在背面。">
+<link rel="canonical" href="https://ca2p.cn/card">
+<link rel="icon" href="../assets/portfolio/assets/about-bear.png">
+<meta property="og:title" content="Carp — 活名片">
+<meta property="og:description" content="hack,code,sleep,repeat — 点一下翻面。">
+<meta property="og:url" content="https://ca2p.cn/card">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d0728; --ink2:#170c42;
+  --cream:#f5f2eb; --cream-dim:#cfc9bd;
+  --blue:#1e40af; --blue-bright:#6f93ff;
+  --red:#b5121b; --red-hot:#e8262f;
+  --line:rgba(245,242,235,.16);
+  --serif:"Noto Serif SC","Songti SC","STSong",serif;
+  --sans:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  --display:"Anton","Arial Black",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;overflow:hidden;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+::selection{background:var(--red-hot);color:#fff}
+
+/* ---------- 午夜机房背景 ---------- */
+.bg{position:fixed;inset:0;pointer-events:none;
+  background:
+   radial-gradient(110vmax 80vmax at 108% 112%,rgba(232,38,47,.40),transparent 60%),
+   radial-gradient(90vmax 70vmax at -10% -8%,rgba(30,64,175,.55),transparent 58%),
+   linear-gradient(168deg,#1a0d4e 0%,var(--ink) 52%,#0a0520 100%);}
+.bg::after{content:"";position:absolute;inset:0;opacity:.55;
+  background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(245,242,235,.03) 3px 4px)}
+.bg-bear{position:fixed;right:-6vmin;top:-8vmin;width:56vmin;opacity:.10;pointer-events:none;transform:rotate(6deg)}
+.bg-word{position:fixed;left:50%;bottom:-4.5vmin;transform:translateX(-50%);
+  font-family:var(--display);font-size:34vmin;line-height:.85;letter-spacing:.02em;white-space:nowrap;
+  color:transparent;-webkit-text-stroke:1.5px rgba(245,242,235,.13);pointer-events:none;user-select:none}
+.bg-word i{font-style:normal;-webkit-text-stroke:1.5px rgba(232,38,47,.35)}
+
+/* ---------- 边角标记 ---------- */
+.corner{position:fixed;z-index:5;font-family:var(--mono);font-size:11px;letter-spacing:.22em;
+  color:var(--cream-dim);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.corner b{color:var(--cream);font-weight:600}
+.corner .dot{width:22px;height:22px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
+.corner .dot svg{width:16px;height:16px}
+.corner.tl{left:22px;top:20px}
+.corner.tr{right:22px;top:20px;text-align:right}
+.corner.tr b{color:var(--red-hot)}
+.hint{position:fixed;z-index:5;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.26em;
+  color:var(--cream-dim);text-transform:uppercase;white-space:nowrap;
+  display:flex;align-items:center;gap:12px}
+.hint::before,.hint::after{content:"";width:34px;height:1px;background:var(--line)}
+.hint b{color:var(--cream);font-weight:600}
+@media(max-width:640px){.corner{font-size:10px;letter-spacing:.16em}.corner.tl{left:16px}.corner.tr{right:16px}}
+
+/* ---------- 卡片舞台 ---------- */
+.stage{position:fixed;inset:0;display:grid;place-items:center;perspective:1600px;z-index:2}
+.rot{width:min(880px,92vw);aspect-ratio:91/55;container-type:inline-size}
+.tilt{width:100%;height:100%;transform-style:preserve-3d;will-change:transform}
+.flip{position:relative;width:100%;height:100%;transform-style:preserve-3d;
+  transition:transform .85s cubic-bezier(.22,.9,.26,1);cursor:pointer;outline:none}
+.flip:focus-visible{box-shadow:0 0 0 3px var(--red-hot);border-radius:4.5cqw}
+.flip.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:4.5cqw;overflow:hidden;
+  backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  box-shadow:0 50px 110px rgba(0,0,0,.6),0 0 0 1px rgba(245,242,235,.16)}
+.face.back{transform:rotateY(180deg)}
+
+/* 手机竖屏：卡片转 90° 横过来 */
+@media(orientation:portrait) and (max-width:700px){
+  .rot{position:absolute;left:50%;top:50%;
+    width:min(94dvh,154vw);
+    transform:translate(-50%,-50%) rotate(90deg)}
+  .hint{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+
+/* ---------- 正面：工牌 ---------- */
+.front{
+  background:
+   radial-gradient(90% 120% at 112% -20%,rgba(181,18,27,.12),transparent 55%),
+   linear-gradient(165deg,#faf7f0,var(--cream) 55%,#ece5d6);
+  color:#171233}
+.front .scan,.back .scan{position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(23,18,51,.035) 3px 4px)}
+.face-in{position:absolute;inset:0;padding:5.2cqw 6cqw;display:flex;flex-direction:column}
+.f-top{display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--mono);font-size:1.85cqw;letter-spacing:.26em;color:#5a5470;text-transform:uppercase}
+.f-top .pid{display:flex;align-items:center;gap:1.6cqw}
+.f-top .bar{width:.9cqw;height:3.4cqw;background:var(--blue);border-radius:.3cqw}
+.f-top b{color:var(--blue);font-weight:600}
+.f-top .ed b{color:var(--red)}
+.f-main{flex:1;display:flex;align-items:center;gap:6cqw;min-height:0}
+.f-bear{width:33cqw;height:33cqw;flex:none;border-radius:50%;overflow:hidden;
+  box-shadow:0 2.4cqw 5cqw rgba(23,18,51,.28),0 0 0 .45cqw #fffdf6}
+.f-bear img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06)}
+.f-id{min-width:0}
+.f-name{font-family:var(--display);font-size:15.5cqw;line-height:.95;letter-spacing:.015em;color:#171233}
+.f-name i{font-style:normal;color:var(--red-hot)}
+.f-roles{list-style:none;margin:2.6cqw 0 0;padding:0;font-size:3.1cqw;line-height:1.85;color:#2b2450;font-weight:600}
+.f-roles li::before{content:"— ";color:var(--red);font-weight:900}
+.f-foot{display:flex;justify-content:space-between;align-items:baseline;gap:3cqw;
+  border-top:.35cqw solid #171233;padding-top:2.4cqw;
+  font-family:var(--mono);font-size:1.85cqw;letter-spacing:.2em;color:#5a5470;text-transform:uppercase}
+.f-foot b{color:#171233;font-weight:600}
+.f-foot .sig{font-family:var(--serif);font-weight:900;font-size:2.6cqw;letter-spacing:.14em;color:#171233;text-transform:none}
+.f-foot .sig em{font-style:normal;color:var(--red)}
+
+/* ---------- 背面：链接 ---------- */
+.back{
+  background:
+   radial-gradient(110% 90% at 112% 118%,rgba(232,38,47,.75) 0%,rgba(181,18,27,.38) 36%,transparent 62%),
+   radial-gradient(80% 70% at -8% -12%,rgba(63,102,255,.45),transparent 58%),
+   linear-gradient(168deg,#1a0d4e 0%,var(--ink) 55%,#0a0520 100%);
+  color:var(--cream)}
+.back .scan{background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(245,242,235,.045) 3px 4px)}
+.b-top{display:flex;justify-content:space-between;align-items:center;
+  font-family:var(--mono);font-size:1.85cqw;letter-spacing:.26em;color:var(--cream-dim);text-transform:uppercase}
+.b-top b{color:#fff;font-weight:600}
+.b-top .seal{display:flex;align-items:center;gap:1.6cqw}
+.b-top .seal .dot{width:4.6cqw;height:4.6cqw;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.b-top .seal svg{width:3.6cqw;height:3.6cqw}
+.b-quote{margin:3.4cqw 0 0;font-family:var(--serif);font-weight:900;font-size:5.2cqw;line-height:1.35}
+.b-quote em{font-style:normal;color:var(--red-hot)}
+.b-quote .q{color:var(--red-hot)}
+.b-links{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:0 6cqw}
+.b-links a{display:flex;justify-content:space-between;align-items:baseline;gap:2.5cqw;
+  padding:1.85cqw .4cqw;border-top:1px solid rgba(245,242,235,.22);
+  color:var(--cream);text-decoration:none;transition:background .2s,padding-left .2s}
+.b-links a:hover,.b-links a:focus-visible{background:rgba(245,242,235,.07);padding-left:1.4cqw;outline:none}
+.b-links .k{font-family:var(--mono);font-size:1.7cqw;letter-spacing:.24em;color:var(--cream-dim);flex:none;text-transform:uppercase}
+.b-links .v{font-size:2.75cqw;font-weight:600;text-align:right;word-break:break-all;line-height:1.35}
+.b-links .v small{display:block;font-weight:400;color:var(--cream-dim);font-size:2cqw;margin-top:.3cqw}
+.b-links a:hover .v{color:#fff}
+.b-links a:hover .k{color:var(--red-hot)}
+
+@media(prefers-reduced-motion:reduce){
+  .flip{transition:none}
+  .b-links a{transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bear" viewBox="0 0 400 360">
+    <circle cx="108" cy="86" r="42" fill="#f5f2eb"/>
+    <circle cx="292" cy="86" r="42" fill="#f5f2eb"/>
+    <circle cx="108" cy="86" r="19" fill="#171233" opacity=".16"/>
+    <circle cx="292" cy="86" r="19" fill="#171233" opacity=".16"/>
+    <path d="M200 42 C302 42 356 118 351 202 C346 290 286 338 200 338 C114 338 54 290 49 202 C44 118 98 42 200 42 Z" fill="#f5f2eb" stroke="#171233" stroke-width="6"/>
+    <g stroke="#171233" stroke-width="4" opacity=".3" fill="none" stroke-linecap="round">
+      <path d="M70 150 q60 26 128 22"/><path d="M62 196 q66 30 140 26"/>
+      <path d="M330 150 q-60 26-128 22"/><path d="M338 196 q-66 30-140 26"/>
+      <path d="M96 96 q44-30 104-30"/><path d="M304 96 q-44-30-104-30"/><path d="M78 118 q52 22 112 20"/><path d="M322 118 q-52 22-112 20"/><path d="M84 288 q50 34 116 34"/><path d="M316 288 q-50 34-116 34"/><path d="M120 66 q36-18 80-18"/><path d="M280 66 q-36-18-80-18"/>
+    </g>
+    <path d="M112 176 l30 16-30 16" fill="none" stroke="#171233" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="274" cy="192" r="11" fill="#171233"/>
+    <ellipse cx="200" cy="262" rx="76" ry="56" fill="#fffdf6" stroke="#171233" stroke-width="5"/>
+    <path d="M172 238 q28-16 56 0 q-4 26-28 26 q-24 0-28-26Z" fill="#171233"/>
+    <path d="M200 264 v16 M200 280 q-20 18-42 6 M200 280 q20 18 42 6" fill="none" stroke="#171233" stroke-width="7" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div class="bg" aria-hidden="true"></div>
+<svg class="bg-bear" viewBox="0 0 400 360" aria-hidden="true"><use href="#bear"/></svg>
+<div class="bg-word" aria-hidden="true">CARP<i>.</i></div>
+
+<div class="corner tl"><span class="dot"><svg aria-hidden="true"><use href="#bear"/></svg></span><span><b>CARP®</b> CARD</span></div>
+<div class="corner tr"><span>EDITION <b>01</b> / PERSONAL ID</span></div>
+
+<main class="stage">
+  <div class="rot">
+    <div class="tilt" id="tilt">
+      <div class="flip" id="flip" role="button" tabindex="0" aria-pressed="false"
+           aria-label="Carp 的名片，点一下翻面查看联系方式">
+        <!-- 正面：工牌 -->
+        <section class="face front" aria-label="名片正面">
+          <div class="scan"></div>
+          <div class="face-in">
+            <div class="f-top">
+              <span class="pid"><span class="bar"></span><span><b>PERSONAL ID</b></span></span>
+              <span class="ed">EDITION <b>01</b></span>
+            </div>
+            <div class="f-main">
+              <div class="f-bear"><img src="../assets/portfolio/assets/about-bear.png" alt="红底白熊，Carp 的标记"></div>
+              <div class="f-id">
+                <div class="f-name">Carp<i>.</i></div>
+                <ul class="f-roles">
+                  <li>大学生IT创新工作室负责人</li>
+                  <li>Github开源作者</li>
+                  <li>渗透测试工程师</li>
+                </ul>
+              </div>
+            </div>
+            <div class="f-foot">
+              <span class="sig">午夜机房<em>。</em></span>
+              <span>SCAN THE SEAL — <b>ca2p.cn/card</b></span>
+            </div>
+          </div>
+        </section>
+        <!-- 背面：链接 -->
+        <section class="face back" aria-label="名片背面，联系方式与链接">
+          <div class="scan"></div>
+          <div class="face-in">
+            <div class="b-top">
+              <span class="seal"><span class="dot"><svg aria-hidden="true"><use href="#bear"/></svg></span><span><b>PERSONAL ID</b></span></span>
+              <span>EDITION 01</span>
+            </div>
+            <p class="b-quote"><span class="q">“</span>hack,code,sleep,<em>repeat</em><span class="q">”</span></p>
+            <nav class="b-links" aria-label="联系方式">
+              <a href="mailto:1101871677@qq.com"><span class="k">Email</span><span class="v">1101871677@qq.com</span></a>
+              <a href="https://github.com/CarpSec" target="_blank" rel="noopener noreferrer"><span class="k">GitHub</span><span class="v">github.com/CarpSec</span></a>
+              <a href="https://bonjour.bio/carpsec" target="_blank" rel="noopener noreferrer"><span class="k">Bonjour</span><span class="v">bonjour.bio/carpsec</span></a>
+              <a href="https://www.cnblogs.com/LeapCarp" target="_blank" rel="noopener noreferrer"><span class="k">Blog</span><span class="v">鲤鱼会游泳<small>cnblogs.com/LeapCarp</small></span></a>
+              <a href="https://ca2p.cn/" target="_blank" rel="noopener noreferrer"><span class="k">Website</span><span class="v">ca2p.cn</span></a>
+              <a href="https://space.bilibili.com/505214275" target="_blank" rel="noopener noreferrer"><span class="k">Bilibili</span><span class="v">@_鲤鱼__<small>space.bilibili.com/505214275</small></span></a>
+            </nav>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div class="hint"><span><b>点一下翻面</b> · TAP TO FLIP</span></div>
+
+<script>
+(function(){
+  var flip = document.getElementById('flip');
+  var tilt = document.getElementById('tilt');
+  var links = flip.querySelectorAll('.b-links a');
+  var flipped = false;
+
+  function setFlipped(next){
+    flipped = next;
+    flip.classList.toggle('flipped', flipped);
+    flip.setAttribute('aria-pressed', String(flipped));
+    flip.setAttribute('aria-label', flipped
+      ? 'Carp 的名片背面，点一下翻回正面'
+      : 'Carp 的名片，点一下翻面查看联系方式');
+    links.forEach(function(a){ a.tabIndex = flipped ? 0 : -1; });
+  }
+  setFlipped(false);
+
+  flip.addEventListener('click', function(e){
+    if (e.target.closest('a')) return; /* 点链接不翻面 */
+    setFlipped(!flipped);
+  });
+  flip.addEventListener('keydown', function(e){
+    if (e.target.closest('a')) return;
+    if (e.key === 'Enter' || e.key === ' '){
+      e.preventDefault();
+      setFlipped(!flipped);
+    }
+  });
+
+  /* 电脑上鼠标悬停微倾（触屏与竖屏旋转时不启用） */
+  var fine = window.matchMedia('(hover:hover) and (pointer:fine)');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var raf = null, tx = 0, ty = 0, cx = 0, cy = 0;
+  function loop(){
+    cx += (tx - cx) * 0.09;
+    cy += (ty - cy) * 0.09;
+    tilt.style.transform = 'rotateX(' + cy.toFixed(3) + 'deg) rotateY(' + cx.toFixed(3) + 'deg)';
+    if (Math.abs(tx - cx) > 0.01 || Math.abs(ty - cy) > 0.01){
+      raf = requestAnimationFrame(loop);
+    } else { raf = null; }
+  }
+  function kick(){ if (!raf) raf = requestAnimationFrame(loop); }
+  document.addEventListener('mousemove', function(e){
+    if (!fine.matches || reduced.matches) return;
+    if (window.matchMedia('(orientation:portrait) and (max-width:700px)').matches) return;
+    tx = (e.clientX / window.innerWidth - 0.5) * 10;
+    ty = (0.5 - e.clientY / window.innerHeight) * 8;
+    kick();
+  });
+  document.addEventListener('mouseleave', function(){ tx = 0; ty = 0; kick(); });
+})();
+</script>
+</body>
+</html>
