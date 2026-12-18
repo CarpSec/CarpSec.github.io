@@ -1,0 +1,55 @@
+/* Portfolio night palette. Photographs, badges and certificates retain their original colors. */
+:root{
+ color-scheme:dark;--white:#17171c;--paper:#202027;--ink:#eae6dd;--sub:#bbb6c3;--blue:#b7aaff;--edge:#494653;
+ --control-bg:#222128f5;--control-edge:#514b61;
+}
+::selection{background:#46387b;color:#fff}
+.skip:focus{background:#eae6dd;color:#17171c}
+#inkVector{fill:#eae6dd}
+#inkVector text{stroke:#eae6dd}
+.grab-hint,.tags li{color:var(--sub)}
+#badgeCasts i{background:linear-gradient(148deg,#0001,#0006 67%,#0002)}
+.badge-back-word span{color:#5544ba}
+.badge-wallet-add{background:#2e2a45;color:#f4efff;border-color:#625783}
+.badge-wallet-add:hover{background:#403660;color:#fff}
+.site-nav,.language-switch{background:var(--control-bg);color:var(--ink);border-color:var(--control-edge)}
+.language-switch:is(:hover,:focus-visible){color:var(--blue);border-color:var(--blue);outline-color:var(--blue)}
+.section-about .ink-ready .ink-char:not(.ink-set){color:#898296}
+.work-art{background:#26242d}
+.zhishi-art{background:#22216f}
+.guide-art{background:#2e2a38}
+.guide-cover{color:#191623}
+.guide-eyebrow,.guide-small{color:#595361}
+.works-progress i{background:var(--blue)}
+.section-experience{--exp-blue:#392a73;--exp-line:#50485e}
+.section-experience .record>summary{background:#24222b;border-color:var(--edge)}
+.section-experience .exp-ordinal{color:var(--blue)}
+.section-experience .is-current .exp-ordinal{color:#fff}
+.section-experience .record>summary:focus-visible{outline-color:var(--blue)}
+.section-experience .exp-body{background:#212029;color:var(--sub)}
+.section-experience .exp-body.case-file{background:#212029;border-color:var(--edge);color:var(--sub)}
+.case-lead{background:#2d2454}
+.case-file h4,.case-chapter strong{color:#d7c9ff}
+.case-points li::marker,.case-chapter li::marker{color:var(--blue)}
+.case-chapter,.case-chapter:nth-child(even){border-color:var(--edge)}
+.case-photo{background:#292632;border-color:var(--edge)}
+.case-photo figcaption{color:var(--sub)}
+.award-card-certificate,.award-card-note{background:#24222b;color:var(--ink);border-color:var(--edge)}
+.award-structure,.award-controls button{color:var(--blue)}
+.award-note-kicker,.award-note-text{color:var(--sub)}
+.award-controls button:hover{border-color:var(--blue)}
+.page-contact,.friend-section{background:#1d1b24}
+.friend-section{border-top:1px solid #3d3947}
+.page-contact footer{border-color:#4e485b}
+.friend-card{background:#25222e;border-color:#50475e}
+.friend-card:is(:hover,:focus-visible){background:#30283d;border-color:var(--blue)}
+.contact-links a:first-child{background:#ddd3f2;color:#25202e}
+#spoolSurface,.paper-roll-fallback,.paper-frame{filter:brightness(.86)}
+#paperStrip{filter:brightness(.89)}
+
+/* Carp's own accents keep their hue at night. */
+.section-about h2 span.about-accent{color:#ff6b61}
+.qingjian-art{background:#0f3d38}
+.qingjian-art .diagram{color:#cdeee2}
+.qingjian-art .zhishi-symbol{color:#cdeee2}
+.qingjian-art .d-note{background:#0f3d38;border-color:#8fd8c291}

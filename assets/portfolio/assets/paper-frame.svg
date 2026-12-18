@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 125" role="presentation">
+<defs>
+ <linearGradient id="rimDepth" x1="30" y1="9" x2="304" y2="98" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#acafae"/><stop offset=".23" stop-color="#ebedeb"/><stop offset=".64" stop-color="#afb2b1"/>
+  <stop offset=".84" stop-color="#626767"/><stop offset="1" stop-color="#292d30"/>
+ </linearGradient>
+ <linearGradient id="rimTop" x1="70" y1="21" x2="83" y2="115" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#fcfcf8"/><stop offset=".15" stop-color="#f3f4f1"/><stop offset=".31" stop-color="#bfc3c2"/>
+  <stop offset=".46" stop-color="#616669"/><stop offset=".67" stop-color="#303538"/><stop offset=".83" stop-color="#aaaead"/><stop offset="1" stop-color="#edefed"/>
+ </linearGradient>
+ <linearGradient id="knot" x1="0" x2="1" y2=".26" gradientUnits="objectBoundingBox">
+  <stop stop-color="#a75c38"/><stop offset=".25" stop-color="#e99261"/><stop offset=".46" stop-color="#f4b084"/>
+  <stop offset=".61" stop-color="#e69a73"/><stop offset=".85" stop-color="#b96039"/><stop offset="1" stop-color="#954522"/>
+ </linearGradient>
+ <path id="rod" d="M43 105C21 105 8 89 8 70C8 50 25 33 49 33L60 33C70 33 74 30 80 25C88 30 93 33 106 33H234C249 33 255 29 261 25C267 30 274 33 285 33H294C318 33 334 50 334 70C334 90 320 105 299 105Z"/>
+ <g id="tieKnot">
+   <path d="M0 31Q-5 21-8 25Q-9 31 1 34L5 31z" fill="url(#knot)" stroke="#b26745" stroke-width=".5"/>
+   <path d="M-4 13C-4 21-4.2 28-5.6 33C-6.3 35.5-4.3 38-1 38L.1 36.8L2.6 38.6C5 38.7 6.2 37.3 5.2 34.4C3.9 30.4 3 22.3 3 13Z" fill="url(#knot)" stroke="#af6743" stroke-width=".6"/>
+   <path d="M-2.7 12.7Q-2.6 27-3.4 34.8M.47 15Q.5 29 2.5 36M4 23Q7 21 9 25" fill="none" stroke="#f5ba91" stroke-width=".99" stroke-linecap="round"/>
+   <path d="M-.55 27.5V35.6M4.3 30l1.1 5.2" fill="none" stroke="#934525" stroke-width=".65" stroke-linecap="round"/>
+ </g>
+</defs>
+<use href="#rod" fill="none" stroke="#2b2d30" stroke-width="9.5"/>
+<use href="#rod" fill="none" stroke="url(#rimDepth)" stroke-width="8.4"/>
+<use href="#rod" fill="none" stroke="#3e4142" stroke-width="5.35"/>
+<use href="#rod" fill="none" stroke="url(#rimTop)" stroke-width="3.72"/>
+<path d="M21 94C11 85 9 79 9 70 9 48 26 32 49 32h11c11 0 14-3 20-8m3 1c9 6 14 7 23 7h128c11 0 20-4 26-8m3 2c8 5 14 6 22 6h9c22 0 37 13 40 32" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="1.04" stroke-linecap="round"/>
+<path d="M16 73c1 17 13 26 26 28m255 .5c18-3 30-14 31-34 1-8-3-14-7-19" fill="none" stroke="#e9edec" stroke-opacity=".78" stroke-width="1.6" stroke-linecap="round"/>
+<use href="#tieKnot" x="80"/><use href="#tieKnot" x="261"/>
+</svg>
