@@ -16,7 +16,7 @@
 .language-switch:is(:hover,:focus-visible){color:var(--blue);border-color:var(--blue);outline-color:var(--blue)}
 .section-about .ink-ready .ink-char:not(.ink-set){color:#898296}
 .work-art{background:#26242d}
-.zhishi-art{background:#22216f}
+.glyph-art{background:#22216f}
 .guide-art{background:#2e2a38}
 .guide-cover{color:#191623}
 .guide-eyebrow,.guide-small{color:#595361}
@@ -51,5 +51,5 @@
 .section-about h2 span.about-accent{color:#ff6b61}
 .qingjian-art{background:#0f3d38}
 .qingjian-art .diagram{color:#cdeee2}
-.qingjian-art .zhishi-symbol{color:#cdeee2}
+.qingjian-art .glyph-symbol{color:#cdeee2}
 .qingjian-art .d-note{background:#0f3d38;border-color:#8fd8c291}

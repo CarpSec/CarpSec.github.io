@@ -2,7 +2,7 @@
 /* Adherent grains: keep common material, pool nearby donors to receivers,
    and pull rounded grains out of the old strokes into the next contours. */
 function createLiquid(canvas,vector,text,outgoing,path){
- const WORDS=window.tonyContent?.phrases || ['我是Carp','欢迎来到我的个人网站','肥肠高兴认识你！','欢迎到页面下方添加我的联系方式！','祝你每天都开开心心~'];
+ const WORDS=window.carpContent?.phrases || ['我是Carp','欢迎来到我的个人网站','肥肠高兴认识你！','欢迎到页面下方添加我的联系方式！','祝你每天都开开心心~'];
  const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n)),mix=(a,b,t)=>a+(b-a)*t,ss=(a,b,t)=>{const u=clamp((t-a)/(b-a));return u*u*(3-2*u)};
  const FONTS='InkLatin,InkCJK,Georgia,serif';
  const layer=canvas.getContext('2d',{alpha:true});

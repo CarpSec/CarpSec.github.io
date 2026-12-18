@@ -1,15 +1,15 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "@id": "https://ttyyyyy.online/en#profile",
+  "@id": "https://ca2p.cn/assets/en.html#profile",
   "name": "Carp",
-  "url": "https://ttyyyyy.online/en",
+  "url": "https://ca2p.cn/assets/en.html",
   "inLanguage": "en",
   "mainEntity": {
     "@type": "Person",
-    "@id": "https://ttyyyyy.online/#carp",
+    "@id": "https://ca2p.cn/#carp",
     "name": "Carp",
-    "url": "https://ttyyyyy.online/en",
+    "url": "https://ca2p.cn/assets/en.html",
     "sameAs": [
       "https://github.com/CarpSec",
       "https://bonjour.bio/carpsec",
@@ -19,34 +19,34 @@
   "hasPart": [
     {
       "@type": "CreativeWork",
-      "@id": "https://ttyyyyy.online/en#project-tanwei",
-      "url": "https://ttyyyyy.online/en#works",
+      "@id": "https://ca2p.cn/assets/en.html#project-tanwei",
+      "url": "https://ca2p.cn/assets/en.html#works",
       "name": "Tanwei",
       "inLanguage": "en",
       "author": {
-        "@id": "https://ttyyyyy.online/#carp"
+        "@id": "https://ca2p.cn/#carp"
       },
       "description": "A deep-learning system for website content-safety review. First author; six modules on Spring Boot + React, 5 violation categories x 3 risk levels x 3 scanning strategies; 96.58% precision and 98.19% recall on a self-built test set of 3,538 samples."
     },
     {
       "@type": "CreativeWork",
-      "@id": "https://ttyyyyy.online/en#project-qingjian",
-      "url": "https://ttyyyyy.online/en#works",
+      "@id": "https://ca2p.cn/assets/en.html#project-qingjian",
+      "url": "https://ca2p.cn/assets/en.html#works",
       "name": "Qingjian",
       "inLanguage": "en",
       "author": {
-        "@id": "https://ttyyyyy.online/#carp"
+        "@id": "https://ca2p.cn/#carp"
       },
       "description": "A multimodal-fusion system for website content-safety detection."
     },
     {
       "@type": "CreativeWork",
-      "@id": "https://ttyyyyy.online/en#project-ctf-automation",
-      "url": "https://ttyyyyy.online/en#works",
+      "@id": "https://ca2p.cn/assets/en.html#project-ctf-automation",
+      "url": "https://ca2p.cn/assets/en.html#works",
       "name": "CTF Automation Plugin",
       "inLanguage": "en",
       "author": {
-        "@id": "https://ttyyyyy.online/#carp"
+        "@id": "https://ca2p.cn/#carp"
       },
       "description": "A plugin that automates CTF competitions, exploring what sparks fly when AI meets automation. In development."
     }

@@ -1,57 +1,54 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "@id": "https://ttyyyyy.online/#profile",
-  "name": "Tony",
-  "url": "https://ttyyyyy.online/",
+  "@id": "https://ca2p.cn/#profile",
+  "name": "Carp",
+  "url": "https://ca2p.cn/",
   "inLanguage": "zh-CN",
   "mainEntity": {
     "@type": "Person",
-    "@id": "https://ttyyyyy.online/#tony",
-    "name": "Tony",
-    "url": "https://ttyyyyy.online/",
+    "@id": "https://ca2p.cn/#carp",
+    "name": "Carp",
+    "url": "https://ca2p.cn/",
     "sameAs": [
-      "https://github.com/gulugulu123A",
-      "https://bonjour.bio/gz4w1b"
+      "https://github.com/CarpSec",
+      "https://bonjour.bio/carpsec",
+      "https://www.cnblogs.com/LeapCarp"
     ]
   },
   "hasPart": [
     {
       "@type": "CreativeWork",
-      "@id": "https://ttyyyyy.online/#project-vibe-coding-guide-skills",
-      "url": "https://ttyyyyy.online/#project-vibe-coding-guide-skills",
-      "name": "Vibe Coding 新手上路指南",
+      "@id": "https://ca2p.cn/#project-tanwei",
+      "url": "https://ca2p.cn/#works",
+      "name": "探微",
       "inLanguage": "zh-CN",
       "author": {
-        "@id": "https://ttyyyyy.online/#tony"
+        "@id": "https://ca2p.cn/#carp"
       },
-      "description": "开源项目创作者 · 从 50+ 小时的真实 AI 协作对话中，提炼出 7 个里程碑的标准化流程 · 开源项目 · GitHub",
-      "citation": {
-        "@type": "CreativeWork",
-        "url": "https://github.com/gulugulu123A/vibe-coding-guide-skills"
-      }
+      "description": "基于深度学习的网站内容安全审核系统，第一作者。Spring Boot + React 六大模块，5 类违规 × 3 级风险 × 3 种扫描策略；自建测试集 3538 样本，精确率 96.58%、召回率 98.19%。"
     },
     {
       "@type": "CreativeWork",
-      "@id": "https://ttyyyyy.online/#project-zhishi",
-      "url": "https://ttyyyyy.online/#project-zhishi",
-      "name": "知拾",
+      "@id": "https://ca2p.cn/#project-qingjian",
+      "url": "https://ca2p.cn/#works",
+      "name": "清鉴",
       "inLanguage": "zh-CN",
       "author": {
-        "@id": "https://ttyyyyy.online/#tony"
+        "@id": "https://ca2p.cn/#carp"
       },
-      "description": "联合创始人 · 深度访谈教师、职场人、大学生、内容创作者等不同职业用户 · 采用 Vibe Coding 辅助开发方式推进，用边界条件引导AI · 正在构建 · 体验入口即将开放"
+      "description": "基于多模态融合的网站内容安全检测系统。"
     },
     {
       "@type": "CreativeWork",
-      "@id": "https://ttyyyyy.online/#project-adventurex",
-      "url": "https://ttyyyyy.online/#project-adventurex",
-      "name": "AdventureX 2026",
+      "@id": "https://ca2p.cn/#project-ctf-automation",
+      "url": "https://ca2p.cn/#works",
+      "name": "CTF 自动化插件",
       "inLanguage": "zh-CN",
       "author": {
-        "@id": "https://ttyyyyy.online/#tony"
+        "@id": "https://ca2p.cn/#carp"
       },
-      "description": "Hacker · 120 小时极限开发：从创意构思到可运行产品原型的完整挑战 · 在团队中负责产品定义、需求拆解与 AI 协作开发"
+      "description": "自动化完成 CTF 比赛的插件，探索 AI 与自动化碰撞的火花。正在开发。"
     }
   ]
 }

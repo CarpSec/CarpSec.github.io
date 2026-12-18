@@ -365,7 +365,7 @@ document.addEventListener('visibilitychange',()=>{last=performance.now();wake()}
 reduced.addEventListener('change',()=>{inkTime=0;wake()});
 const copy=read('copyMail'),status=read('copyStatus');
 if(copy)copy.onclick=async()=>{
- const text=window.tonyContent?.email || 'tht801113@163.com';
+ const text=window.carpContent?.email || '1101871677@qq.com';
  try{await navigator.clipboard.writeText(text);status.textContent=(document.documentElement.lang==='en'?'Email copied.':'邮箱已复制。')}
  catch {
    const fld=document.createElement('textarea');fld.value=text;fld.setAttribute('aria-label',(document.documentElement.lang==='en'?'Email address':'邮箱地址'));
@@ -374,9 +374,6 @@ if(copy)copy.onclick=async()=>{
    fld.remove();status.textContent=success?(document.documentElement.lang==='en'?'Email copied.':'邮箱已复制。'):(document.documentElement.lang==='en'?'Email address: ':'邮箱地址：')+text;
  }
 };
-document.querySelectorAll('a[href="#project-zhishi"]').forEach(a=>a.addEventListener('click',()=>{
- const box=document.querySelector('#project-zhishi details');if(box)box.open=true
-}));
 function revealProjectHash(){
  const id=location.hash.slice(1);
  if(!id.startsWith('project-'))return;
