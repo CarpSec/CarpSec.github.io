@@ -1,6 +1,6 @@
 # Carp — 个人网站
 
-Carp（李玉清）的个人网站源码。线上地址：**https://ca2p.cn/**
+Carp 的个人网站源码。线上地址：**https://ca2p.cn/**
 
 ## 内容
 
@@ -17,7 +17,7 @@ Carp（李玉清）的个人网站源码。线上地址：**https://ca2p.cn/**
 
 ## 技术
 
-纯静态 HTML / CSS / JS，无构建步骤，无后端。设计灵感来自 [ttyyyyy.online](https://ttyyyyy.online/)。
+纯静态 HTML / CSS / JS，无构建步骤，无后端。
 
 ## 本地预览
 
